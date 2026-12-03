@@ -43,7 +43,7 @@
     "eslint-plugin-qwik": "^1.4.5",
     "prettier": "^3.2.4",
     "shiki": "^1.2.0",
-    "supabase": "^2.76.15",
+    "supabase": "2.122.1",
     "tailwindcss": "^4.1.4",
     "ts-node": "^10.9.2",
     "tsx": "^4.20.3",
