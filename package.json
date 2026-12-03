@@ -2,7 +2,7 @@
   "name": "learn-qwik",
   "description": "Learn Qwik Core | Free Qwik learning platform",
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
   "private": true,
   "trustedDependencies": [
